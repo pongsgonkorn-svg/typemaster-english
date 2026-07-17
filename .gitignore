@@ -1,0 +1,18 @@
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Gemini / Antigravity Agent temporary files
+.gemini/
+.agents/
+scratch/
+*.log
+transcript*.jsonl
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.user
