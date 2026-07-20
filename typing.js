@@ -373,6 +373,7 @@ const TypingEngine = (() => {
     if (sentBadge) sentBadge.classList.remove('active');
   }
 
-  return { start, reset, getStats, setListeningMode, getWordBoundaries };
+  window.TypingEngine = { start, reset, getStats, setListeningMode, getWordBoundaries };
+  return window.TypingEngine;
 })();
 

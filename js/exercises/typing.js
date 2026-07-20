@@ -274,5 +274,6 @@ const TypingEngine = (() => {
     if (state.inputEl) state.inputEl.removeEventListener('keydown', handleKeydown);
   }
 
-  return { start, reset, getStats, setListeningMode, getWordBoundaries };
+  window.TypingEngine = { start, reset, getStats, setListeningMode, getWordBoundaries };
+  return window.TypingEngine;
 })();

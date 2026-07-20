@@ -50,8 +50,7 @@ var CURRICULUM = {
           color: "#22c55e",
           description: "อาหาร เครื่องดื่ม การกินดื่มเบื้องต้น",
           dataVar: "MODULE_A1_04_FOOD_DRINK",
-          unlockAt: { trackId: "cefr_a1", moduleId: "a1_03_people_family" },
-          comingSoon: true
+          unlockAt: { trackId: "cefr_a1", moduleId: "a1_03_people_family" }
         },
         {
           id: "a1_05_places_things",
@@ -60,8 +59,7 @@ var CURRICULUM = {
           color: "#22c55e",
           description: "สถานที่รอบตัวและสิ่งของที่ใช้บ่อย",
           dataVar: "MODULE_A1_05_PLACES_THINGS",
-          unlockAt: { trackId: "cefr_a1", moduleId: "a1_04_food_drink" },
-          comingSoon: true
+          unlockAt: { trackId: "cefr_a1", moduleId: "a1_04_food_drink" }
         },
         {
           id: "a1_06_colors_shapes",

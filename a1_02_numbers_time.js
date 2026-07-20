@@ -272,22 +272,22 @@ var MODULE_A1_02_NUMBERS_TIME = {
           ]
         },
         {
-          id: "full",
-          word: "full",
-          phonetic: "/fʊl/",
-          pronunciation_thai: "ฟูล",
-          meaning_thai: "เต็ม",
-          emoji: "🥛",
+          id: "all",
+          word: "all",
+          phonetic: "/ɔːl/",
+          pronunciation_thai: "ออล",
+          meaning_thai: "ทั้งหมด",
+          emoji: "🌐",
           color: "#22c55e",
           sentences: [
-            "The cup is full.",
-            "My room is full.",
-            "I am full now."
+            "They ate all the food.",
+            "I want all of this.",
+            "We clean all the rooms."
           ],
           sentences_thai: [
-            "ถ้วย ใบนั้น เต็ม",
-            "ห้อง ของฉัน เต็ม",
-            "ฉัน อิ่ม แล้วตอนนี้"
+            "พวกเขา กิน อาหาร ทั้งหมด",
+            "ฉัน ต้องการ ทั้งหมด ของ สิ่งนี้",
+            "พวกเรา ทำความสะอาด ห้อง ทั้งหมด"
           ]
         },
         {

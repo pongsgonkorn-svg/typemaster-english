@@ -636,6 +636,20 @@ body::after {
   transform: translateY(-3px);
   box-shadow: 0 8px 30px rgba(0,0,0,0.3);
 }
+.special-stages-grid .track-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.special-stages-grid .track-card:nth-child(1):hover {
+  border-color: var(--cyan) !important;
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.2);
+}
+
+.special-stages-grid .track-card:nth-child(2):hover {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+}
 .track-card.locked {
   opacity: 0.5;
   cursor: not-allowed;
@@ -1769,3 +1783,143 @@ body::after {
   width: 0%;
   transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+/* ═══════════════════════════════════════════════════════
+   SPECIAL STAGES STYLE LAYOUT
+   ═══════════════════════════════════════════════════════ */
+.special-stage-wrap {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.special-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.special-stage-label {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--cyan);
+  text-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+}
+
+.special-score-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: rgba(255,255,255,0.08);
+  padding: 6px 16px;
+  border-radius: 20px;
+  color: var(--yellow);
+  border: 1px solid rgba(255, 235, 59, 0.2);
+}
+
+/* Boss Health Bar Styling */
+.boss-hp-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  box-shadow: inset 0 0 15px rgba(239, 68, 68, 0.05);
+}
+
+.boss-avatar-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.boss-emoji {
+  font-size: 2.2rem;
+  filter: drop-shadow(0 0 8px rgba(239, 68, 68, 0.6));
+}
+
+.boss-name {
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  color: #ef4444;
+  text-shadow: 0 0 8px rgba(239, 68, 68, 0.3);
+}
+
+.boss-hp-bar-bg {
+  width: 100%;
+  height: 16px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.boss-hp-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #b91c1c, #ef4444);
+  box-shadow: 0 0 12px #ef4444;
+  border-radius: 8px;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.boss-hp-text {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+
+/* Time Attack Countdown Styling */
+.time-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 242, 254, 0.2);
+}
+
+.time-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dim);
+}
+
+.time-countdown-value {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--cyan);
+  text-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+  transition: color 0.3s ease, transform 0.1s ease;
+}
+
+/* Animation Classes */
+.shake {
+  animation: shakeAnim 0.4s ease;
+}
+
+@keyframes shakeAnim {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+
+.flash-green {
+  animation: flashGreenAnim 0.5s ease;
+}
+
+@keyframes flashGreenAnim {
+  0% { color: var(--cyan); transform: scale(1); }
+  50% { color: var(--green); transform: scale(1.15); text-shadow: 0 0 20px var(--green); }
+  100% { color: var(--cyan); transform: scale(1); }
+}
+

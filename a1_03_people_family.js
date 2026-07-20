@@ -310,22 +310,22 @@ var MODULE_A1_03_PEOPLE_FAMILY = {
           ]
         },
         {
-          id: "who",
-          word: "who",
-          phonetic: "/huː/",
-          pronunciation_thai: "ฮู",
-          meaning_thai: "ใคร",
-          emoji: "❓",
+          id: "he",
+          word: "he",
+          phonetic: "/hiː/",
+          pronunciation_thai: "ฮี",
+          meaning_thai: "เขา (ผู้ชาย)",
+          emoji: "👨",
           color: "#22c55e",
           sentences: [
-            "Who can help me?",
-            "Who is that teacher?",
-            "Who wants this book?"
+            "He is a good student.",
+            "Where does he live?",
+            "He works in the office."
           ],
           sentences_thai: [
-            "ใคร สามารถ ช่วย ฉัน",
-            "ใคร คือ ครู คนนั้น",
-            "ใคร ต้องการ หนังสือ เล่มนี้"
+            "เขา คือ นักเรียน ที่ดี",
+            "ที่ไหน คือที่ที่ เขา อาศัยอยู่",
+            "เขา ทำงาน ใน สำนักงาน"
           ]
         }
       ]
