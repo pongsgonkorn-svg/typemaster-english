@@ -68,8 +68,7 @@ var CURRICULUM = {
           color: "#22c55e",
           description: "คำศัพท์เกี่ยวกับสีสัน รูปทรง และลักษณะที่มองเห็น",
           dataVar: "MODULE_A1_06_COLORS_SHAPES",
-          unlockAt: { trackId: "cefr_a1", moduleId: "a1_05_places_things" },
-          comingSoon: true
+          unlockAt: { trackId: "cefr_a1", moduleId: "a1_05_places_things" }
         },
         {
           id: "a1_07_actions_verbs",
@@ -78,8 +77,7 @@ var CURRICULUM = {
           color: "#22c55e",
           description: "คำกริยาการแสดงท่าทางและการเคลื่อนไหวพื้นฐาน",
           dataVar: "MODULE_A1_07_ACTIONS_VERBS",
-          unlockAt: { trackId: "cefr_a1", moduleId: "a1_06_colors_shapes" },
-          comingSoon: true
+          unlockAt: { trackId: "cefr_a1", moduleId: "a1_06_colors_shapes" }
         },
         {
           id: "a1_08_adjectives",
